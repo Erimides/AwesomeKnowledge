@@ -8,6 +8,20 @@
 
 - **1080p / Sumbs externos/ botón de anuncios:** [Rive](https://www.rivestream.app/)|[Corsflix](https://watch.corsflix.net/)|[Meowtv](https://meowtv.ru/)|[FlickyStream](https://flickystream.mov/)|[Ghostflix](https://ghostflix.st/)|[Way2Movies](https://beta.way2movies.live/)
 
+
+### Anime
+
+- [AnimeAV1](https://animeav1.com/)
+- [Latanime](https://latanime.org/)
+- [JkAnime](https://jkanime.net/)
+- [AnimeJara](https://animejara.com/)
+- [tioanime](https://tioanime.com/)
+- [animed23](https://animed23.com/)
+- [veranimes](https://wwv.veranimes.net/)
+- [mundodonghua](https://www.mundodonghua.com/)
+- [estrenosanime](https://estrenosanime.net/)
+- [animeflv](https://animeflv.com.de/)
+
 ### Servidor dedicado :ship:
 !!! info
     Un solo servidor, es mejor en terminos de velocidad. Usar Bloqueador de anuncios.

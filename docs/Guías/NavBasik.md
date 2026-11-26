@@ -37,6 +37,7 @@ Estos pueden ser instalados desde el administrador de extensiones del respectivo
 
 ## Recomendaciones
 
-- Utilizar siempre un [e-mail tempora](temp-mail.org)
+- Utilizar siempre un [e-mail temporal](temp-mail.org)
 - No utilizar contraseñas habituales ni repetir nombres de usuario  
 - No poner datos personales verdaderos
+- Ver el indice de [privsec](/Indice/privsec)

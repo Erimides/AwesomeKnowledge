@@ -55,7 +55,7 @@ En esta guía todas las extensiones recomendadas seran de Torrent,
     Si quieres anonimizar y camuflar tus datos de trafico IP en la red para evitar actores maliciosos sugerimos el uso de una [VPN](/Indice/privsec/#vpn) :wink:
 
 ??? Torrentio
-    [Instalar](torrentio.strem.fun){ .md-button .md-button--primary style: color:red } 
+    [Instalar](https://torrentio.strem.fun/configure){ .md-button .md-button--primary style: color:red } 
 
     - `#!python Providers:` Dejarlos así, todos marcados por defecto
     - `#!python Sorting:` Por calidad, luego por semilleros ("By quality then by size")
