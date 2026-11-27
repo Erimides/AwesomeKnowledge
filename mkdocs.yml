@@ -35,7 +35,7 @@ nav:
 
   - Inicio: index.md
   - Indice:
-    - Privacidad y seguridad: Indice/privsec.md
+    - Privacidad Simple: Indice/privsec.md
     - Peliculas y Series: Indice/MovieTV.md
     - Música: Indice/Musik.md
   - Guías:
