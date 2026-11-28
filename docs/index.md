@@ -30,23 +30,11 @@ O para configuraciones y mucho más
 - Intentaremos mantener la seguridad del usuario ante todo, aún así lamentablemente, ya que las herramientas estan fuera de nuestro control no podemos garantizarla en nombre de nadie
 - Este proyecto es una mera compilación de datos, no distribuye material bajo Copyright ni pretende hacerlo. Recomendamos a los usuarios mantenerse bajo las leyes de su país, como terceros al no poder garantizarlo, no nos hacemos responsables de ninguna violación de Copyright que puedan ocasionar los datos aquí compartidos.
 
-## Mini Glosario
 
-- :ship: = Para navegador
-- :desktop_computer: = Para escritorio (Si esta solo = Todos los sistemas operativos listados abajo)
-    * :window: = Windows
-    * :penguin: = Linux 
-    * **+**:apple: = macOS
-
-- :mobile_phone: = Para telefono
-    *  :robot: = Para android
-    * **+** :apple: = Para iOS
-
-- :heart: = favorito del editor
-- :wink: = [jeje](https://www.youtube.com/watch?v=idqsQ0OD9ZI)
 ---
 ## creditos:
 
 - [FMHY](https://fmhy.net/) Inspiración principal a este proyecto, gracias por mantener un indice de buena calidad
 - [Viren070](https://github.com/Viren070) Gracias por escribir una guía tan completa
+- [Todos aquellos que contribuyeron al glosario **educativo** de piratería](https://fluffle.cc/piracyglossary)
 - Todos aquellos que trabajan por el contenido libre y gratis para todos

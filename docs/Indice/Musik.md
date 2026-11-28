@@ -1,21 +1,21 @@
 # Música, audio, podcasts
 
 ## Streaming musical
-
+ppl
 ### Apps de streaming 
 
-- [Limusic](https://limusic.app/) Cliente de YTMusic :desktop: :robot:
-- [Sonora](https://sonorahq.org/) Streaming :desktop:
-- [Metrolist](https://metrolist.meowery.eu/):mobile_phone: :heart:/ [FlowTube](https://github.com/Flow-Tube/Flow-Desktop):robot: Clients de YTM :desktop:
-- [Morphe](https://morphe.software/) Parche para quitar anuncios de YT :robot:
+- [Limusic](https://limusic.app/) Cliente de YTMusic :octicons-device-desktop-16: :simple-android:
+- [Sonora](https://sonorahq.org/) Streaming :octicons-device-desktop-16:
+- [Metrolist](https://metrolist.meowery.eu/):material-cellphone: :rocket:/ [FlowTube](https://github.com/Flow-Tube/Flow-Desktop):simple-android: Clients de YTM :octicons-device-desktop-16:
+- [Morphe](https://morphe.software/) Parche para quitar anuncios de YT :simple-android:
 - [funkwhale](https://funkwhale.audio/) Plataforma descentralizada de música
 
 ### Podcasts
 
-- [Spotify Podcasts](https://open.spotify.com/genre/podcasts-web) :ship::desktop:
-- [Pocket Casts](https://pocketcasts.com/) :desktop::mobile_phone:
+- [Spotify Podcasts](https://open.spotify.com/genre/podcasts-web) :material-web::octicons-device-desktop-16:
+- [Pocket Casts](https://pocketcasts.com/) :octicons-device-desktop-16::material-cellphone:
 - [Listen Notes](https://www.listennotes.com/login-lite/?next=https://www.listennotes.com/)
-- [AntennaPod](https://antennapod.org/de/):robot:
+- [AntennaPod](https://antennapod.org/de/):simple-android:
 
 ### Spotify
 **Herramientas para spotify**
@@ -55,12 +55,12 @@
 - [khinsider](https://downloads.khinsider.com/) Game Soundtracks / MP3 / FLAC / ALAC / [descargar en masa](https://github.com/madLinux7/khi-explorer)
 
 ## Herramientas de audio
-- [FFMPEG](https://ffmpeg.org/) [shutterencoder](https://www.shutterencoder.com/)[sox](https://sourceforge.net/projects/sox/):desktop: [flicflac](https://github.com/DannyBen/FlicFlac),[lamexp](https://sourceforge.net/projects/lamexp/):window: Convertidor de audio
-- [EqualizerAPO](https://equalizerapo.com/), [GUI](https://sourceforge.net/projects/peace-equalizer-apo-extension/)/[7.1 Surround](https://hesuvi.net/) :window: // [easyeffects](https://easyeffects.org/#Installation) :penguin: // [CoreEQ](https://github.com/andreypudov/core-eq) :apple:
+- [FFMPEG](https://ffmpeg.org/) [shutterencoder](https://www.shutterencoder.com/)[sox](https://sourceforge.net/projects/sox/):octicons-device-desktop-16: [flicflac](https://github.com/DannyBen/FlicFlac),[lamexp](https://sourceforge.net/projects/lamexp/):fontawesome-brands-windows: Convertidor de audio
+- [EqualizerAPO](https://equalizerapo.com/), [GUI](https://sourceforge.net/projects/peace-equalizer-apo-extension/)/[7.1 Surround](https://hesuvi.net/) :fontawesome-brands-windows: // [easyeffects](https://easyeffects.org/#Installation) :simple-linux: // [CoreEQ](https://github.com/andreypudov/core-eq) :simple-apple:
 - [VoiceMeeter](https://vb-audio.com/Voicemeeter/index.htm) Mezclador de volumen :windows:
-- [autoeq](https://autoeq.app/) / [peqDB](https://peqdb.com/) Configurar equalizadores :ship:
+- [autoeq](https://autoeq.app/) / [peqDB](https://peqdb.com/) Configurar equalizadores :material-web:
 - [Audiorelay](https://audiorelay.net/) / [SnapCast](https://github.com/badaix/snapcast) / [SonoBUS] Sincronizar entrada y salida de audio entre dispositivos
-- [Tonalic](https://tonalics.com/), [TunerNinja](https://tuner.ninja/) :ship: //[tuner](https://codeberg.org/thetwom/Tuner), [Musekit](https://github.com/Kwasow/Musekit) :robot:
+- [Tonalic](https://tonalics.com/), [TunerNinja](https://tuner.ninja/) :material-web: //[tuner](https://codeberg.org/thetwom/Tuner), [Musekit](https://github.com/Kwasow/Musekit) :simple-android:
 
 ### Reproductores de audio
 **Android**
@@ -71,31 +71,31 @@
 - [Musicolet](https://krosbits.in/musicolet/)
 
 ---
-- [Astra](https://astramusic.dev/) :desktop:
-- [Foobar2000](https://www.foobar2000.org/), [componentes](https://audio-file.org/foobar2000-list-of-components/), [medidor uv](https://audio-file.org/foobar2000-vu-meter-skins-gallery/):desktop:
-- [aimp](https://aimp.ru/) :window: :penguin: :robot:
-- [musicbee](https://getmusicbee.com/) :window:
-- [WACUP](https://getwacup.com/) :window:
+- [Astra](https://astramusic.dev/) :octicons-device-desktop-16:
+- [Foobar2000](https://www.foobar2000.org/), [componentes](https://audio-file.org/foobar2000-list-of-components/), [medidor uv](https://audio-file.org/foobar2000-vu-meter-skins-gallery/):octicons-device-desktop-16:
+- [aimp](https://aimp.ru/) :fontawesome-brands-windows: :simple-linux: :simple-android:
+- [musicbee](https://getmusicbee.com/) :fontawesome-brands-windows:
+- [WACUP](https://getwacup.com/) :fontawesome-brands-windows:
 
 
 ### Servidores musicales
 Compartí tu musica descargada entre todos los dispositivos que quieras
 
-- [Navidrome](https://navidrome.org/) :desktop:
+- [Navidrome](https://navidrome.org/) :octicons-device-desktop-16:
 - [AirSonic Advanced](https://github.com/airsonic-advanced/airsonic-advanced)
 - [koel](https://koel.dev/)
 - [iBroadcast](https://ibroadcast.com/home/)
 
 ### Metadata de audio
-- [MP3Tag](https://www.mp3tag.de/en/) :apple: :window: / [musicbrainzpicard](https://picard.musicbrainz.org/) :desktop:
+- [MP3Tag](https://www.mp3tag.de/en/) :simple-apple: :fontawesome-brands-windows: / [musicbrainzpicard](https://picard.musicbrainz.org/) :octicons-device-desktop-16:
 
 ### Arte de albumes
 - [coversearch](https://covers.musichoarders.xyz/) /[coveratlas](https://www.coveratlas.com/) / [albumart](https://albumart.digital/) / [bigpictures](https://bigpictures.xyz/) Motores de busqueda de tapas de albums
 - [spotifyart](https://spotify-art.vercel.app/) Descargador de tapas de albums
 
 ### Identificar canciones
-- [songrec](https://songrec.fossplant.re/) :penguin: :window:
-- [Shazam](https://www.shazam.com/) :apple: :mobile_phone: :ship:
+- [songrec](https://songrec.fossplant.re/) :simple-linux: :fontawesome-brands-windows:
+- [Shazam](https://www.shazam.com/) :simple-ios: :material-cellphone: :material-web:
 - [watzatsong](https://www.watzatsong.com/en) Comunidad donde preguntar el nombre de la canción
 
 ### Letras
@@ -117,8 +117,8 @@ Compartí tu musica descargada entre todos los dispositivos que quieras
 - [sonic visualizer](https://www.sonicvisualiser.org/)
 - [spek](https://www.spek.cc/)
 
-### Edición de audio
-- [awesomelinuxaudio](https://gitlab.com/nodiscc/awesome-linuxaudio) :penguin:  /[Awesome music production](https://github.com/ad-si/awesome-music-production) / [Astudio](https://www.afreestudio.com/) - Indices de herramientas de edición musical
+## Edición de audio
+- [awesomelinuxaudio](https://gitlab.com/nodiscc/awesome-linuxaudio) :simple-linux:  /[Awesome music production](https://github.com/ad-si/awesome-music-production) / [Astudio](https://www.afreestudio.com/) - Indices de herramientas de edición musical
 
 - [audioSEX](https://audiosex.pro/)/[KVRaudio](https://www.kvraudio.com/)/[vicontrol](https://vi-control.net/community/) foros de producción de audio
 

@@ -1,6 +1,6 @@
 # Peliculas y TV
 
-## Streaming :ship:
+## Streaming :material-web:
 !!! warning
     Usar un bloqueador de anuncios para cualquiera de estos sitios, ir rotando segun conveniencia de sitios. 
 - **4k / Subs externos/Botón de anuncios:** 
@@ -22,7 +22,7 @@
 - [estrenosanime](https://estrenosanime.net/)
 - [animeflv](https://animeflv.com.de/)
 
-### Servidor dedicado :ship:
+### Servidor dedicado :material-web:
 !!! info
     Un solo servidor, es mejor en terminos de velocidad. Usar Bloqueador de anuncios.
 
@@ -32,7 +32,7 @@
 - [PressPlay](https://pressplayz.top/) 1080p / subs externos
 - [arc018](https://arc018.stream/) 1080p Sin redirecciones raras
 
-## Sitios de descarga :ship:
+## Sitios de descarga :material-web:
 !!! warning
     utilizar [Salteadores de redireccion](/privsec/#sobrepasar-redirecciones)
 
@@ -40,7 +40,7 @@
 - [111477](https://a.111477.xyz/)|[Vegamovies](https://1vegamovies.buzz/)|[DownloadEverythingfromeverywhere](https://downloadeverythingfromeverywhere.com/)| [MKVBase](https://mkvbase.site/) | [DDLbase](https://ddlbase.com/)|[Acer](https://acermovies.net/) | [XDMovies](https://xdmovies.com/)|[Movieparadise](https://movieparadise.org/)| Peliculas/TV/Anime/4k/HEVC 
 
 
-### Descargar Anime :ship:
+### Descargar Anime :material-web:
 - [KayoAnime](https://kayoanime.com/)
 - [Hi10Anime](https://hi10anime.com/)
 - [Wotaku](https://wotaku.wiki/websites?t=download) Indice de sitios de descarga y streaming anime
@@ -48,11 +48,11 @@
 
 ## Apps de streaming
 
-- [Vyla Home](https://vyla.cc/products/home) :desktop_computer:
+- [Vyla Home](https://vyla.cc/products/home) :octicons-device-desktop-16:
 
 ## Apps de Torrent
 
-- :heart:[Stremio](https://www.stremio.com/):desktop_computer::mobile_phone:/[StremioCommunity](https://github.com/Zaarrg/stremio-community-v5)(full mpv) :window:/[StremioKai](https://allecsc.github.io/Stremio-Kai/):window:/[StremioEnchanced](https://github.com/REVENGE977/stremio-enhanced):desktop_computer:/[StremioWeb](https://web.stremio.com/):ship: Pronto tendrá su propia guía
+- :rocket:[Stremio](https://www.stremio.com/):octicons-device-desktop-16::material-cellphone:/[StremioCommunity](https://github.com/Zaarrg/stremio-community-v5)(full mpv) :fontawesome-brands-windows:/[StremioKai](https://allecsc.github.io/Stremio-Kai/):fontawesome-brands-windows:/[StremioEnchanced](https://github.com/REVENGE977/stremio-enhanced):octicons-device-desktop-16:/[StremioWeb](https://web.stremio.com/):material-web: Pronto tendrá su propia guía
 
 - [Prowlarr](https://github.com/Prowlarr/Prowlarr),[Jackett](https://github.com/Jackett/Jackett),[Bobarr](https://github.com/iam4x/bobarr-v2)/- - [Nefarious](https://lardbit.github.io/nefarious/),[Traktarr](https://github.com/l3uddz/traktarr),[Flexget](https://flexget.com/) autodescargar torrents
 - [Radarr](https://radarr.video/) Autodescargar torrents de peliculas
@@ -62,7 +62,7 @@
 
 
 
-## Sitios de torrent :ship:
+## Sitios de torrent :material-web:
 - [1337x Movies](https://1337x.to/movie-library/1/) Peliculas /TV / Anime 
 - [Rutracker](https://rutracker.org/forum/index.php?c=2) Peliculas / TV / Anime
 - [Rive](https://www.rivestream.app/)

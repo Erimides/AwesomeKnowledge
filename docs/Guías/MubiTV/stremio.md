@@ -2,7 +2,7 @@
 
 !!! info
     Esta  guía esta basada en la de [Viren070](https://guides.viren070.me/stremio), Solo que separada en dos y traducida al español. Gracias Viren070 por tu grandiosa guía! El material de Debrid se encontrara separado en una guía proxima.
-    Perfil de donación a [Viren](https://ko-fi.com/Viren070) (No esta afiliado de ninguna manera con nosotros, en ese caso habríamos copiado y pegado su guía):heart:
+    Perfil de donación a [Viren](https://ko-fi.com/Viren070) (No esta afiliado de ninguna manera con nosotros, en ese caso habríamos copiado y pegado su guía):rocket:
 
 ### Que es Stremio?
 
@@ -10,8 +10,8 @@ Lo que me gusta de Stremio es que, por si solo no es más que un reproductor y a
 
 ### Dispositivos compatibles con Stremio
 
-- :desktop_computer: (siguiendo nuestro glosario)
-- :mobile_phone: y iPad
+- :octicons-device-desktop-16: (siguiendo nuestro glosario)
+- :material-cellphone: y iPad
 - FireTV
 - Steamdeck
 - AndroidTV

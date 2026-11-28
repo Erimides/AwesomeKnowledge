@@ -1,24 +1,26 @@
 # Inicio de la navegación.
-
+Los pasos a hacer antes que cualquier otra cosa.
+En caso contrario la superficie de ataques aumenta drasticamente.
 
 
 
 
 ---
-## Navegadores recomendados
+## Navegadores esenciales
 
-Para navegar el internet con seguridad y privacidad uno necesita un navegador fiable, este sera su barco.
+Para navegar el internet con seguridad y privacidad uno necesita un navegador fiable, este sera su barco. 
+Debes tener y utilizar uno de estos navegadores antes de pasar a cualquier cosa
 
 **Navegadores de escritorio recomendados**
  
- - [Librewolf](https://librewolf.net/) :heart:
+ - [Librewolf](https://librewolf.net/) :rocket:
  - [Mozilla Firefox](https://www.firefox.com)
  - [Brave](https://brave.com/download/)
 
 
 **Navegadores para android recomendados** 
 
-  - [IronFox](https://ironfoxoss.org/) :heart: Para instalar seguir el boton de download y clickear "directly from us"
+  - [IronFox](https://ironfoxoss.org/) :rocket: Para instalar seguir el boton de download y clickear "directly from us"
   - [Cromite](https://github.com/uazo/cromite) 
   - [Brave](https://brave.com/download/)
 
@@ -26,8 +28,9 @@ Para navegar el internet con seguridad y privacidad uno necesita un navegador fi
 
 ## Extensiones esenciales
 
-Recomendamos las siguientes extensiones para navegador.
+ Las siguientes extensiones para navegador son OBLIGATORIAS para continuar con la guía.
 Estos pueden ser instalados desde el administrador de extensiones del respectivo navegador.
+Bloquean
 
 - [uBlock Origin](https://addons.mozilla.org/en-US/firefox/addon/ublock-origin/) El mejor bloqueador de anuncios web.
 - ViolentMonkey [FF](https://addons.mozilla.org/en-US/firefox/addon/violentmonkey/) [Chrome](https://chromewebstore.google.com/detail/violentmonkey/ jinjaccalgkegednnccohejagnlnfdag?pli=1) con el siguiente [script](https://codeberg.org/gongchandang49/bypass-all-shortlinks-debloated) para sobrepasar redirecciones,  instalar script clickeando donde dice Install from Codeberg, seras redireccionado a violentmonkey donde debes instalar nuevamente.
@@ -40,4 +43,5 @@ Estos pueden ser instalados desde el administrador de extensiones del respectivo
 - Utilizar siempre un [e-mail temporal](temp-mail.org)
 - No utilizar contraseñas habituales ni repetir nombres de usuario  
 - No poner datos personales verdaderos
-- Ver el indice de [privsec](/Indice/privsec)
+- Ver el indice de [privsec](/Indice/privsec) que se espeja con esta guía
+- Luego ver el glosario para cualquier termino extraño como "torrent"

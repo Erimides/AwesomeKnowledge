@@ -4,25 +4,25 @@
 
 **Generales**
 
-- [uBlock Origin](https://github.com/gorhill/uBlock):ship::heart:/ [Adguard](https://github.com/AdguardTeam/AdguardBrowserExtension) / [uBO Lite]():material-information-outline:{ title="uBO Lite es mucho menos potente que uBO" } Bloqueadores de anuncios generales, se instalan como extensión del navegador
-- [Zen](https://irbis.sh/zen/):desktop_computer: Bloqueador de anuncios general abarcativo a todo el sistema 
-- [Sponsorblock](https://sponsor.ajay.app/):ship: Bloqueador de patrocinadores en videos. [Info de la comunidad](https://wiki.sponsor.ajay.app/w/Community).
+- [uBlock Origin](https://github.com/gorhill/uBlock):material-web::rocket:/ [Adguard](https://github.com/AdguardTeam/AdguardBrowserExtension) / [uBO Lite]():material-information-outline:{ title="uBO Lite es mucho menos potente que uBO" } Bloqueadores de anuncios generales, se instalan como extensión del navegador
+- [Zen](https://irbis.sh/zen/):octicons-device-desktop-16: Bloqueador de anuncios general abarcativo a todo el sistema 
+- [Sponsorblock](https://sponsor.ajay.app/):material-web: Bloqueador de patrocinadores en videos. [Info de la comunidad](https://wiki.sponsor.ajay.app/w/Community).
 
 **Spotify** :fontawesome-brands-spotify:
 
-- [SpotX](https://github.com/SpotX-Official/SpotX)/[Linux/Mac](https://github.com/SpotX-Official/SpotX-Bash):desktop_computer: Bloqueador de anuncios para Spotify.
-- [SpotSponsorblock](https://spotsponsorblock.org/):ship: Bloqueador de sponsors en los podcasts de Spotify.
+- [SpotX](https://github.com/SpotX-Official/SpotX)/[Linux/Mac](https://github.com/SpotX-Official/SpotX-Bash):octicons-device-desktop-16: Bloqueador de anuncios para Spotify.
+- [SpotSponsorblock](https://spotsponsorblock.org/):material-web: Bloqueador de sponsors en los podcasts de Spotify.
 
 **Twitch** :fontawesome-brands-twitch:
 
-- [Adguard Extra](https://github.com/AdguardTeam/AdGuardExtra):ship: Extensión y/o insertador de scripts.
-- [Script VAFT](https://github.com/ryanbr/TwitchAdSolutions#scripts):ship:
+- [Adguard Extra](https://github.com/AdguardTeam/AdGuardExtra):material-web: Extensión y/o insertador de scripts.
+- [Script VAFT](https://github.com/ryanbr/TwitchAdSolutions#scripts):material-web:
 
 **Vallas de pago en diarios** :
 
-- [Bypass paywalls clean](https://gitflic.ru/project/magnolia1234/bpc_uploads):heart::ship: extensión con montones de sitios compatibles para atravesar la valla de pago
-- [Freedium](https://freedium-mirror.cfd/):ship: Sitio para saltarse las vallas de Medium
-- [wallabag](https://wallabag.org/):desktop_computer: Self hosted
+- [Bypass paywalls clean](https://gitflic.ru/project/magnolia1234/bpc_uploads):rocket::material-web: extensión con montones de sitios compatibles para atravesar la valla de pago
+- [Freedium](https://freedium-mirror.cfd/):material-web: Sitio para saltarse las vallas de Medium
+- [wallabag](https://wallabag.org/):octicons-device-desktop-16: Self hosted
 
 
 
@@ -33,8 +33,8 @@
 
 ### **Sobrepasar redirecciones**
 
-- [ Bypass All Shortlinks Debloated](https://codeberg.org/gongchandang49/bypass-all-shortlinks-debloated):ship: Sobrepasa todos los acortadores de links
-- [Evade](https://skipped.lol/) Sobrepasa todas las redirecciones de anuncios:ship:
+- [ Bypass All Shortlinks Debloated](https://codeberg.org/gongchandang49/bypass-all-shortlinks-debloated):material-web: Sobrepasa todos los acortadores de links
+- [Evade](https://skipped.lol/) Sobrepasa todas las redirecciones de anuncios:material-web:
 
 ### Filtros 
 Se le agregan a uBO como una protección extra, advirtiendole de sitios maliciosos
@@ -65,7 +65,7 @@ Se le agregan a uBO como una protección extra, advirtiendole de sitios malicios
 
 ### Analisis online
 
-- [VirusTotal](https://www.virustotal.com/gui/home/upload) :heart:  
+- [VirusTotal](https://www.virustotal.com/gui/home/upload) :rocket:  
 
 ### VPN
 !!! info
