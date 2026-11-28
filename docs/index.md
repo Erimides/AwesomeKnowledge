@@ -1,6 +1,7 @@
 # Librethoth
 Colección en constante desarrollo de guías e información de util para el uso de varios tipos de Software.
 
+
 ## Que software cubrimos?
 Intentamos priorizar software libre y preferentemente gratuito.
 
@@ -19,7 +20,8 @@ La mayoría de Software se encontrara en repositorios de codigo.
 Ya existen decenas de indices sobre sitios web o apps gratis, como geniales colecciones Awesome en github o FMHY.NET que inspiraron este proyecto.
 Lo que falta son guías, no solo saber lo que hay que usar si no ademas el como utilizarlo.
 
-## Estructura.
+## Estructura.![Image title](imgs/miralasguias.png){: .rounded width="350" align=right}
+
 En la carpeta indice podras encontrar herramientas recomendadas por categoría como en FMHY.net, solo que mucho mas selecto. En la carpeta guías se explicara como instalar por github por ejemplo, o como utilizar ciertas herramientas para las que se necesita algo más de conocimientos.
 O para configuraciones y mucho más
 

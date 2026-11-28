@@ -59,7 +59,7 @@ ppl
 - [EqualizerAPO](https://equalizerapo.com/), [GUI](https://sourceforge.net/projects/peace-equalizer-apo-extension/)/[7.1 Surround](https://hesuvi.net/) :fontawesome-brands-windows: // [easyeffects](https://easyeffects.org/#Installation) :simple-linux: // [CoreEQ](https://github.com/andreypudov/core-eq) :simple-apple:
 - [VoiceMeeter](https://vb-audio.com/Voicemeeter/index.htm) Mezclador de volumen :windows:
 - [autoeq](https://autoeq.app/) / [peqDB](https://peqdb.com/) Configurar equalizadores :material-web:
-- [Audiorelay](https://audiorelay.net/) / [SnapCast](https://github.com/badaix/snapcast) / [SonoBUS] Sincronizar entrada y salida de audio entre dispositivos
+- [Audiorelay](https://audiorelay.net/) / [SnapCast](https://github.com/badaix/snapcast) / [SonoBUS](https://sonobus.net/) Sincronizar entrada y salida de audio entre dispositivos
 - [Tonalic](https://tonalics.com/), [TunerNinja](https://tuner.ninja/) :material-web: //[tuner](https://codeberg.org/thetwom/Tuner), [Musekit](https://github.com/Kwasow/Musekit) :simple-android:
 
 ### Reproductores de audio

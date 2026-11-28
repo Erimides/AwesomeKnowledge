@@ -52,7 +52,7 @@ Las extensiones que hacen que puedas ver lo que quieras.
 En esta guía todas las extensiones recomendadas seran de Torrent, 
 !!! warning
     Si vives en un país donde la ley prohiba el trafico por torrent de contenido bajo copyright debería seguir la ley, ya que ademas de ser ilegal sufrirías las consecuencias por que tu IP no esta camuflada.
-    Si quieres anonimizar y camuflar tus datos de trafico IP en la red para evitar actores maliciosos sugerimos el uso de una [VPN](/Indice/privsec/#vpn) :wink:
+    Si quieres anonimizar y camuflar tus datos de trafico IP en la red para evitar actores maliciosos sugerimos el uso de una [VPN  ](../../Indice/privsec.md#vpn) :wink:
 
 ??? Torrentio
     [Instalar](https://torrentio.strem.fun/configure){ .md-button .md-button--primary style: color:red } 

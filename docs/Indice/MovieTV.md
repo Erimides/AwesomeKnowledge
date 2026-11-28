@@ -4,9 +4,9 @@
 !!! warning
     Usar un bloqueador de anuncios para cualquiera de estos sitios, ir rotando segun conveniencia de sitios. 
 - **4k / Subs externos/Botón de anuncios:** 
-[Movy](https://www.movy.sx/)|[Popcorn](https://popcornmovies.st/)|[7movies](https://7movies.ac/)|[CineJoy](https://cinejoy.pk/)|[Atlantic](https://atlantic.bz/)|[ShuttleTV](https://shuttletv.pk/)|[Flystream](https://flystream.net/)|[vivarium](vivarium.su)|[Sweetfox](https://sweetfox.app/)|[Chillflix](https://www.chillflix.lol/)|[MoanaTV](https://moanatv.lfmx.app/beta)|[Cinecat](https://cinecat.eu/)|[Aether](https://aether.st/)|[Dulo](https://dulo.mov/)|[Arrowtv](https://arrowtv.net/)  
+[Movy](https://www.movy.sx/)|[Popcorn](https://popcornmovies.st/)|[7movies](https://7movies.ac/)|[CineJoy](https://cinejoy.pk/)|[Atlantic](https://atlantic.bz/)|[ShuttleTV](https://shuttletv.pk/)|[Flystream](https://flystream.net/)|[vivarium](https://vivarium.st/)|[Sweetfox](https://sweetfox.app/)|[Chillflix](https://www.chillflix.lol/)|[MoanaTV](https://moanatv.lfmx.app/beta)|[Cinecat](https://cinecat.eu/)|[Aether](https://aether.st/)|[Dulo](https://dulo.mov/)|[Arrowtv](https://arrowtv.net/)  
 
-- **1080p / Sumbs externos/ botón de anuncios:** [Rive](https://www.rivestream.app/)|[Corsflix](https://watch.corsflix.net/)|[Meowtv](https://meowtv.ru/)|[FlickyStream](https://flickystream.mov/)|[Ghostflix](https://ghostflix.st/)|[Way2Movies](https://beta.way2movies.live/)
+- **1080p / Subs externos/ botón de anuncios:** [Rive](https://www.rivestream.app/)|[Corsflix](https://watch.corsflix.net/)|[Meowtv](https://meowtv.ru/)|[FlickyStream](https://flickystream.mov/)|[Ghostflix](https://ghostflix.st/)|[Way2Movies](https://beta.way2movies.live/)
 
 
 ### Anime
@@ -34,10 +34,10 @@
 
 ## Sitios de descarga :material-web:
 !!! warning
-    utilizar [Salteadores de redireccion](/privsec/#sobrepasar-redirecciones)
+    utilizar [Salteadores de redireccion](privsec.md#sobrepasar-redirecciones)
 
 
-- [111477](https://a.111477.xyz/)|[Vegamovies](https://1vegamovies.buzz/)|[DownloadEverythingfromeverywhere](https://downloadeverythingfromeverywhere.com/)| [MKVBase](https://mkvbase.site/) | [DDLbase](https://ddlbase.com/)|[Acer](https://acermovies.net/) | [XDMovies](https://xdmovies.com/)|[Movieparadise](https://movieparadise.org/)| Peliculas/TV/Anime/4k/HEVC 
+- [111477](https://a.111477.xyz/)|[Vegamovies](https://1vegamovies.buzz/)| [MKVBase](https://mkvbase.site/) | [DDLbase](https://ddlbase.com/)|[Acer](https://acermovies.net/) | [XDMovies](https://xdmovies.com/)|[Movieparadise](https://movieparadise.org/)| Peliculas/TV/Anime/4k/HEVC 
 
 
 ### Descargar Anime :material-web:
@@ -52,7 +52,7 @@
 
 ## Apps de Torrent
 
-- :rocket:[Stremio](https://www.stremio.com/):octicons-device-desktop-16::material-cellphone:/[StremioCommunity](https://github.com/Zaarrg/stremio-community-v5)(full mpv) :fontawesome-brands-windows:/[StremioKai](https://allecsc.github.io/Stremio-Kai/):fontawesome-brands-windows:/[StremioEnchanced](https://github.com/REVENGE977/stremio-enhanced):octicons-device-desktop-16:/[StremioWeb](https://web.stremio.com/):material-web: Pronto tendrá su propia guía
+- :rocket:[Stremio](https://www.stremio.com/)/:octicons-device-desktop-16::material-cellphone:/[StremioCommunity](https://github.com/Zaarrg/stremio-community-v5)(full mpv) :fontawesome-brands-windows:/[StremioKai](https://allecsc.github.io/Stremio-Kai/):fontawesome-brands-windows:/[StremioEnchanced](https://github.com/REVENGE977/stremio-enhanced):octicons-device-desktop-16:/[StremioWeb](https://web.stremio.com/):material-web: Pronto tendrá su propia guía
 
 - [Prowlarr](https://github.com/Prowlarr/Prowlarr),[Jackett](https://github.com/Jackett/Jackett),[Bobarr](https://github.com/iam4x/bobarr-v2)/- - [Nefarious](https://lardbit.github.io/nefarious/),[Traktarr](https://github.com/l3uddz/traktarr),[Flexget](https://flexget.com/) autodescargar torrents
 - [Radarr](https://radarr.video/) Autodescargar torrents de peliculas

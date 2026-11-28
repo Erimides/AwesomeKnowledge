@@ -32,7 +32,7 @@ Debes tener y utilizar uno de estos navegadores antes de pasar a cualquier cosa
 Estos pueden ser instalados desde el administrador de extensiones del respectivo navegador.
 Bloquean
 
-- [uBlock Origin](https://addons.mozilla.org/en-US/firefox/addon/ublock-origin/) El mejor bloqueador de anuncios web.
+- :rocket: [uBlock Origin](https://addons.mozilla.org/en-US/firefox/addon/ublock-origin/) El mejor bloqueador de anuncios web.
 - ViolentMonkey [FF](https://addons.mozilla.org/en-US/firefox/addon/violentmonkey/) [Chrome](https://chromewebstore.google.com/detail/violentmonkey/ jinjaccalgkegednnccohejagnlnfdag?pli=1) con el siguiente [script](https://codeberg.org/gongchandang49/bypass-all-shortlinks-debloated) para sobrepasar redirecciones,  instalar script clickeando donde dice Install from Codeberg, seras redireccionado a violentmonkey donde debes instalar nuevamente.
 
 !!! info
@@ -40,8 +40,8 @@ Bloquean
 
 ## Recomendaciones
 
-- Utilizar siempre un [e-mail temporal](temp-mail.org)
+- Utilizar siempre un [e-mail temporal](https://temp-mail.org/en/)
 - No utilizar contraseñas habituales ni repetir nombres de usuario  
 - No poner datos personales verdaderos
-- Ver el indice de [privsec](/Indice/privsec) que se espeja con esta guía
+- Ver el indice de [privsec](../Indice/privsec.md) que se espeja con esta guía
 - Luego ver el glosario para cualquier termino extraño como "torrent"

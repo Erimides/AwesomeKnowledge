@@ -2,11 +2,15 @@ site_name: LibreThoth
 site_url: https://Librethoth.pages.dev/
 extra_css:
   - stylesheets/extra.css
+plugins:
+  - search
+  - glightbox
+  
 theme:
   palette:
     scheme: slate
   name: material
-    
+
 features: 
     - content.tooltips
     - content.footnote.tooltips
@@ -30,7 +34,9 @@ features:
       - line_spans: __span
       - pygments_lang_class: true
       - pymdownx.inlinehilite
-
+      - attr_list
+      - md_in_html
+      - pymdownx.blocks.caption
    
 
 nav:

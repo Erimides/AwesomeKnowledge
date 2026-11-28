@@ -1,5 +1,5 @@
 # Glosario
-Toda la información que uno necesita saber antes de comenzar a navegar
+Toda la información que uno necesita saber antes de comenzar a navegar.
 
 ## Iconos
 
@@ -16,8 +16,11 @@ Toda la información que uno necesita saber antes de comenzar a navegar
 |:material-web:|Disponible para navegador|
 |:simple-github:|Descarga en github|
 |:simple-opensourceinitiative:|Software Open source|
+
 ---
+
 ## Terminos Generales
+
 | Termino     | Definicion                          |
 | ----------- | ------------------------------------ |
 | `2FA`       | Autenticación de dos factores, un proceso de seguridad donde los usuarios proveen diferentes metodos de autenticación para auto verificarse. |
@@ -48,7 +51,9 @@ Toda la información que uno necesita saber antes de comenzar a navegar
 |`VirusTotal`|Sitio web que provee servicios gratuitos de analisis de URLs y archivos|
 |`Warez`|Termino utilizado para describir cualquier contenido pirata, software, música, videojuegos, peliculas etc.|
 
-## Terminos deLibros, Comics y Mangas
+---
+
+## Terminos de Libros, Comics y Mangas
 
 | Termino     | Definicion |
 |             |            |
@@ -68,6 +73,8 @@ Toda la información que uno necesita saber antes de comenzar a navegar
 |`Scanlator`|Alguien que adquiere un manga, lo escanéa, lo traduce y lo comparte online|
 |`Webmanga`|Un manga públicado por internet, no en papel|
 |`Webtoon`| Un comic públicado por internet, normalmente de origen surcoreano|
+
+---
 
 ## Peliculas/TV/Anime
 
@@ -95,6 +102,8 @@ Toda la información que uno necesita saber antes de comenzar a navegar
 |`Telesync`|Es una publicación que a diferencia de CAM tiene el potencial de una mayor calidad audio/video. Debido a que captura el audio directamente de la fuente de sonido, con señales FM o conexión directa al sonido. El video se captura utilizando una camara profesional y tripode desde la zona de proyección |
 |`Transparencia`|El limite de calidad de lo que el humano puede percibir|
 |`Widevine`|DRM desarrollado por Google aplicado a todos los servicios de streaming|
+
+---
 
 ## Música
 
@@ -132,8 +141,13 @@ Toda la información que uno necesita saber antes de comenzar a navegar
 |`ROM`|Archivo con copia de los datos del juego|
 |`Steam emu`|Emulador de steam, permite a los usuarios jugar juegos de steam sin utilizar Steam oficial|
 |`Trainer`|Programas de trampas para alterar aspectos del juego a conveniencia del jugador ej "modo invencible"|
+---
+
+
 
 ## Torrents
+
+
 
 |Termino|Definición|
 |||
@@ -159,3 +173,4 @@ Toda la información que uno necesita saber antes de comenzar a navegar
 |`Torrent`|Un archivo torrent, o archivo de meta-info es un archivo de computadora que contiene metadata sobre archivos y carpetas a distribuir. Usualmente tienen una lista de las ubicaciones red de los trackers, que son computadoras que ayudan a que los participantes del sistema se encuentren con facilidad y formar grupos de distribución efectivos|
 |`Tracker/Rastreador`|Un tracker BitTorrent es un tipo especial de servidor que asiste la comunicación entre pares que utilicen el protocolo BitTorrent.El servidor tracker mantiene la cuenta de donde residen las copias del archivo en la computadora del par, cuales estan disponibles para cuando el cliente las pida ayudando a coordinar la efectiva transmisión y re-ensamblado del archivo copiado.|
 
+---
