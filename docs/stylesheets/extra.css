@@ -2,6 +2,13 @@
 .md-typeset img.rounded {
   border-radius: 12px;
 }
+a:has(svg) svg > title {
+  display: none;
+}
+
+.md-typeset img.rounded {
+  border-radius: 12px;
+}
 .md-typeset .center-buttons {
   text-align: center;
 }
