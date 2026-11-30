@@ -1,21 +1,21 @@
 # Glosario
 Toda la información que uno necesita saber antes de comenzar a navegar.
 
-## Iconos
+## Iconos 
 
 |Icono|Definiciíon|
 |||
-|:rocket:|Favorito del editor|
-|:octicons-device-desktop-16:|Disponible para escritorio (Cualquier Sistema)|
-|:fontawesome-brands-windows:|Disponible para Windows|
-|:simple-linux:|Disponible para Linux|
-|:simple-apple:|Disponible para Apple|
-|:material-cellphone:|Disponible para cualquier celular|
-|:simple-android:|Disponible para Android|
-|:simple-ios:|Disponible para iOS|
-|:material-web:|Disponible para navegador|
-|:simple-github:|Descarga en github|
-|:simple-opensourceinitiative:|Software Open source|
+|:rocket:{ title="Favorito del editor" }|Favorito del editor|
+|:octicons-device-desktop-16:{ title="Disponible para escritorio"}|Disponible para escritorio (Cualquier Sistema)|
+|:fontawesome-brands-windows:{ title="Disponible para Windows"}|Disponible para Windows|
+|:fontawesome-brands-linux:{ title="Disponible para Linux"}|Disponible para Linux|
+|:fontawesome-brands-apple:{ title="Disponible para macOS"}|Disponible para Apple|
+|:material-cellphone:{ title="Disponible para celular"}|Disponible para cualquier celular|
+|:fontawesome-brands-android:{ title="Disponible para Android"}|Disponible para Android|
+|:material-apple-ios:{ title="Disponible para iOS"}|Disponible para iOS|
+|:material-web:{ title="Disponible para navegador"}|Disponible para navegador|
+|:octicons-mark-github-16:{ title="Disponible en github"}|Descarga en github|
+|:material-open-source-initiative:|Software Open source|
 
 ---
 

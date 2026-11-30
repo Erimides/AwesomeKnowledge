@@ -10,17 +10,19 @@ En caso contrario la superficie de ataques aumenta drasticamente.
 
 Para navegar el internet con seguridad y privacidad uno necesita un navegador fiable, este sera su barco. 
 Debes tener y utilizar uno de estos navegadores antes de pasar a cualquier cosa
+ 
+![test](https://upload.wikimedia.org/wikipedia/commons/f/f3/Rembrandt_Christ_in_the_Storm_on_the_Lake_of_Galilee.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original){: .rounded width="200" align=right}
 
 **Navegadores de escritorio recomendados**
  
- - [Librewolf](https://librewolf.net/) :rocket:
+ - [Librewolf](https://librewolf.net/) :rocket:{ title="Favorito del editor" }
  - [Mozilla Firefox](https://www.firefox.com)
  - [Brave](https://brave.com/download/)
 
 
 **Navegadores para android recomendados** 
 
-  - [IronFox](https://ironfoxoss.org/) :rocket: Para instalar seguir el boton de download y clickear "directly from us"
+  - [IronFox](https://ironfoxoss.org/) :rocket:{ title="Favorito del editor" } Para instalar seguir el boton de download y clickear "directly from us"
   - [Cromite](https://github.com/uazo/cromite) 
   - [Brave](https://brave.com/download/)
 
@@ -32,7 +34,7 @@ Debes tener y utilizar uno de estos navegadores antes de pasar a cualquier cosa
 Estos pueden ser instalados desde el administrador de extensiones del respectivo navegador.
 Bloquean
 
-- :rocket: [uBlock Origin](https://addons.mozilla.org/en-US/firefox/addon/ublock-origin/) El mejor bloqueador de anuncios web.
+- :rocket:{ title="Favorito del editor" } [uBlock Origin](https://addons.mozilla.org/en-US/firefox/addon/ublock-origin/) El mejor bloqueador de anuncios web.
 - ViolentMonkey [FF](https://addons.mozilla.org/en-US/firefox/addon/violentmonkey/) [Chrome](https://chromewebstore.google.com/detail/violentmonkey/ jinjaccalgkegednnccohejagnlnfdag?pli=1) con el siguiente [script](https://codeberg.org/gongchandang49/bypass-all-shortlinks-debloated) para sobrepasar redirecciones,  instalar script clickeando donde dice Install from Codeberg, seras redireccionado a violentmonkey donde debes instalar nuevamente.
 
 !!! info

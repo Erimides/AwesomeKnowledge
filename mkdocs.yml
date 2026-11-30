@@ -9,7 +9,9 @@ plugins:
 theme:
   palette:
     scheme: slate
-  name: material
+  name: zensical
+  favicon: imgs/Gilgamesh_Tablet_XI.svg
+  logo: imgs/Gilgamesh_Tablet_XI.svg
 
 features: 
     - content.tooltips

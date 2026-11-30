@@ -25,6 +25,8 @@ Lo que falta son guías, no solo saber lo que hay que usar si no ademas el como 
 En la carpeta indice podras encontrar herramientas recomendadas por categoría como en FMHY.net, solo que mucho mas selecto. En la carpeta guías se explicara como instalar por github por ejemplo, o como utilizar ciertas herramientas para las que se necesita algo más de conocimientos.
 O para configuraciones y mucho más
 
+**NO OLVIDES LEER EL [GLOSARIO](glosario.md).** Mientras no te proveera seguridad extra es un diccionario muy util
+
 
 ## Descargo de responsabilidad y legales
 
@@ -40,3 +42,4 @@ O para configuraciones y mucho más
 - [Viren070](https://github.com/Viren070) Gracias por escribir una guía tan completa
 - [Todos aquellos que contribuyeron al glosario **educativo** de piratería](https://fluffle.cc/piracyglossary)
 - Todos aquellos que trabajan por el contenido libre y gratis para todos
+- Logo de Editor B, CC BY 4.0, via Wikimedia Commons
