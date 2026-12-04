@@ -120,11 +120,14 @@ Toda la información que uno necesita saber antes de comenzar a navegar.
 |`Transcodificados`|Transcodificar un archivo significa convertir de un formato a otro, Transcode es cualquier archivo convertido, pero se usa en contextos negativos. Como "Malisimo transcode/transcodificado|
 |`transparencia`|El limite de calidad de lo que el humano puede percibir|
 
+## Juegos
+
 |Terminos|Definición|
 |||
 |`CFW`|Firmware personalizado (Custom Firmware) se refiera a una versión alterada del sistema del software original|
 |`CSF`|Archivos de Steam Limpios (Clean Steam Files) Archivos de juego que cuya DRM no fue quebrada descargados directo de Steam.|
 |`Crack`|Un archivo o grupo de archivos que te deja pasar o "romper" (crack) el DRM en un juego o software para permitirte utilizarlo sin necesidad de pagar|
+|`Decompilación`|Un juego cuyo código se le hace ingeniería inversa y recrea|
 |`Denuvo`|Denuvo es un tipo de DRM encontrado en juegos. Es extremadamente dificil de romper.|
 |`DLC`|Contenido descargable, es contenido adicional creado para un juego ya publicado.|
 |`DLC Unlocker`|Desbloqueador de DLCs Herramienta de software que permite a los usuarios acceder a estos sin pagar o comprarlos|
@@ -134,6 +137,7 @@ Toda la información que uno necesita saber antes de comenzar a navegar.
 |`Keygen`|Generador de claves, programa de computadora que genera claves de licencia para software. Por ej. un numero serial utilizado para desbloquear una pieza del software|
 |`Loader`|Programa que modifica el ejecutable para sobrepasar el DRM|
 |`Parche`|Pequeño programa que modifica el codigo maquina de otro programa|
+|`Port`|Adaptación del juego para otro sístema operativo.|
 |`Pre-Crack`|Archivos de software ya cracked para una instalación mas sencilla|
 |`Pre-instalado /portabñe`|Archivos ya instalados en una carpeta para ser extraídos sin que el usuario los extraiga|
 |`Release group`|Grupo de individuos responsables del cracking empaquetado y distribución de juegos y software.|
