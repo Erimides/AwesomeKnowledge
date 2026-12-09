@@ -163,6 +163,14 @@ Evitá los enlaces de descarga falsos. Usá los enlaces de **Torrents / Magnets*
 - [Onlinebooks](https://onlinebooks.library.upenn.edu/)
 - [Springer](https://link.springer.com/search?showAll=false&query=&facet-content-type=%22Book%22)
 
+### Repositorios y Bibliotecas Institucionales
+- [REBIUN](https://www.rebiun.org/directorio-repositorios) Indice de repositorios en Universidades Españolas
+- [UNAM](https://repositorio.unam.mx/)
+- [Conaliteg](https://libros.conaliteg.gob.mx/)
+- [UNLP](https://sedici.unlp.edu.ar/)
+- [redbiblioUNC](https://redbiblio.unc.edu.ar/) Ciencia y tecnología
+- [UTN](https://ria.utn.edu.ar/home) Tecnología
+
 ### Libros de clase 
 - [ivypanda](https://ivypanda.com/blog/1000-open-textbooks-and-learning-resources-for-all-subjects/) Libros de clase Open source
 - [Textbooks Motor de busqueda](https://cse.google.com/cse?cx=011394183039475424659:5bfyqg89ers) Busqueda multisitio
@@ -173,10 +181,11 @@ Evitá los enlaces de descarga falsos. Usá los enlaces de **Torrents / Magnets*
 - [CLP](https://personal.math.ubc.ca/~CLP/) Calculo
 - [Pearson](https://www.reddit.com/r/Piracy/comments/smm6ib/how_to_download_the_new_pearson_online_textbooks/) Guía para descargar libros desde Pearson (Pronto la traduciremos)
 - [coreecon](https://www.core-econ.org/) Economía
+- [UOTI](https://uotinitiative.org/es/)
+
 
 ### STEM
 
-- :rocket: [Scielo](https://www.scielo.org/es/) Textos cientificos
 - [AwesomeAI](https://github.com/owainlewis/awesome-artificial-intelligence#free-content) Libros de inteligencia artificial
 - [intechopen](https://www.intechopen.com/) Ciencia
 - [Nakescientists](https://www.thenakedscientists.com/) Podcasts/Shows/Ciencia
@@ -192,3 +201,164 @@ Evitá los enlaces de descarga falsos. Usá los enlaces de **Torrents / Magnets*
 - [Semiwiki](https://semiwiki.com/) Semiconductores
 - [PdFiles](https://www.pdfiles.net/) Libros de tecno
 - [Explanations](https://magcius.github.io/xplain/article/) Computadoras
+
+### Libros de Historia
+- [Recomendados de r/askHistorians](https://www.reddit.com/r/AskHistorians/wiki/books/)
+- [Fundación CarlosSlim](https://fundacioncarlosslim.org/conoce-nuestro-catalogo-gratuito-en-linea-de-libros-de-historia-y-novela-historica/)
+- [Internet Archive Colección](https://archive.org/details/LIBROS_HISTORIA)
+- [Early Modern Texts](https://www.earlymoderntexts.com/)
+- [World History](https://www.worldhistory.org/) Enciclopedias mundiales
+- [Cartas Van Gogh](https://museovangogh.org/cartas-de-van-gogh/)
+- [Classical Library](https://docs.google.com/spreadsheets/d/e/2PACX-1vRkUFBfVVqv5Tr2aZS4apFNpTJ-ys6VqeQxgsAI1v7cH5putIgchYWJAVGHuu0lWGmdD2DU7Vb1o7XH/pubhtml) Colección de textos clasicos (inglés)
+- [The internet classics](https://classics.mit.edu/) Filosofía
+- [Entre parentesis](https://www.yorku.ca/inpar/) Relatos historicos
+
+### Citas / Poesía
+- [Wikiquote](https://www.wikiquote.org/)
+- [poesi.as](https://www.poesi.as/)
+- [rincondepoesía](https://www.rincondepoesia.com/)
+- [PoetryFOundation](https://www.poetryfoundation.org/)
+- [rimar.io](https://rimar.io/) Diccionario de Rimas, sinonimos y adjetivos
+
+### Programación
+- [Free-programming-books-es](https://ebookfoundation.github.io/free-programming-books-search/?&sect=books&file=free-programming-books-es.md) y - [Libros de programación gratis](https://github.com/midudev/libros-programacion-gratis), [2](https://librosgratis.dev/) Indice de libros gratis Indice de libros gratis (Inglés)
+- [OpenLibro](https://openlibro.com/categoria/programacion/)
+- [O'Reilly](https://www.oreilly.com/) Tec/Programar/Prueba gratis infinita limpiando cookies y haciendose nueva cuenta
+- [scanlibs](https://scanlibs.com/)
+- [it-ebooks](https://it-ebooks.info/)
+- [IEEXplore](https://ieeexplore.ieee.org/Xplore/home.jsp)
+### Papers Academicos
+- [Latindex](https://www.latindex.org/)
+- :rocket: [Scielo](https://www.scielo.org/es/) Textos cientificos
+- [SciHub](https://sci-hub.ru/)- [Mirrors](https://vertsluisants.fr/index.php?article4/where-scihub-libgen-server-down) [Vk](https://vk.com/sci_hub)
+- **SCIHUB HERRAMIENTAS** [SCIHUB BOT](https://t.me/scihubot) / [Extensión](https://addons.mozilla.org/en-US/firefox/addon/sci-hub-scholar/) / [Botón de descarga](https://greasyfork.org/en/scripts/370246-sci-hub-button)/[PDF Descarga](https://gagarine.medium.com/use-sci-hub-with-zotero-as-a-fall-back-pdf-resolver-cf139eb2cea7)/
+[Torrent Dump](https://www.reddit.com/r/scihub/comments/edwi9b/libgenscihub_db_dumpstorrents_on_ipfs/)/[Redirigir](https://greasyfork.org/en/scripts/412498)
+- [Arxiv](https://arxiv.org/) / [Chinarxiv](https://chinarxiv.org/)
+- **Herramientas Arxiv** [Chatbot](https://www.alphaxiv.org/) / [Busqueda](https://arxivxplorer.com/)/ [3d](https://soarxiv.org/)/[movil](https://github.com/ScholarXIV/OpenScholarXIV)
+- [Google scholar](https://scholar.google.com/) / [Citrus](https://citrus-search.com/#/) / [Researchgate](https://www.researchgate.net/) / [Scilit](https://www.scilit.com/)
+- [Scholarkey](https://addons.mozilla.org/de/firefox/addon/scholarkey//)/[Script](https://greasyfork.org/scripts/582149)/[Sci-Doc-Bypass](https://greasyfork.org/en/scripts/35521-bypass-paywalls-for-scientific-documents)
+- [Refseek](https://www.refseek.com/) Motor de busqueda academico
+
+### Manuales
+- [ManualCatalogue](https://manualcatalogue.com/es/manual-search) Utilizar correo temporal,[Manuales](https://www.manuales.com.co/) [2](https://www.manuales.mx/) [3](https://www.manual.ar/) [Manual+](https://manuals.plus/es/) [demanual](https://demanual.com/) Directorios de manuales de instrucciones
+- [RepairWiki](https://repair.wiki/w/Main_Page) Wiki de articulos de reparación
+- [iFixit](https://ifixit.com/) Manuales de reparación
+- [restarter](https://wiki.restarters.net/Main_Page) Wiki de reparación de dispositivos
+- [Manned](https://manned.org/) Manuales de sistemas operativos
+- [Antiqueradio](https://antiqueradio.org/welcome.htm) Reparar radios vintage
+- [Retrosix](https://retrosix.wiki/wiki/retrosix-wiki) Reparar consolas retro
+- [Laboratorio de David Klenfield](https://neurophysics.ucsd.edu/Manuals/) Manuales de instrumentos de laboratorio
+- [exploitee](https://exploitee.rs/) Wiki de hacks para dispositivo
+
+## Documentos/Articulos
+- [The Free Library](https://www.thefreelibrary.com/)
+- [Nexus search](https://t.me/nexus_search/214)
+
+### Declasificado / Filtrados
+**Archivos desclasificados de Epstein**
+- [Epstein research](https://www.reddit.com/r/Epstein/comments/1rc3gaz/megathread_list_of_research_tools_and_websites/) Sitios y herramientas para investigar el caso de Epstein
+- [Epstein Exposed](https://epsteinexposed.com/)
+- [JMail](https://jmail.world/)/[Wiki](https://jmail.world/wiki)
+- [Epstein secrets](https://epsteinsecrets.com/)
+- [Exposing Epstein](https://exposingepstein.com/)
+- [Epstein Library](https://www.justice.gov/epstein)
+- [Epstein Visualizer](https://epsteinvisualizer.com/)
+
+- [WikiLeaks](https://wikileaks.org/) Documentos filtrados
+- [Documentos desclasificados](https://www.uncensoredlibrary.com/en)
+- [FBI Vaults](https://vault.fbi.gov/) Docs del FBI
+- [The black vault](https://www.theblackvault.com/) docs declasficados
+- [Cryptome](https://cryptome.org/) docs filtrados
+- [LibofLeaks](https://search.libraryofleaks.org/) docs filtrados
+- [Snowden Files](https://github.com/iamcryptoki/snowden-archive) docs filtrados por Snowden
+- [Leaked google](https://www.zachvorhies.com/google_leaks/) docs filtrados de Google
+
+## Esoterico/Cultura
+- [Sacred text](https://sacred-texts.com/) Esoterica, mitología, folklore
+- [Libris Adepti](https://librisadepti.com/) Esoterica, ocultismo
+- [Biblioteca Pleytades](https://www.bibliotecapleyades.net/esp_tema.htm)
+- [Brujitas](https://brujitas.online/biblioteca) (No probamos la seguridad de las descargas), [Hermetics](https://hermetics.net/)[Biblioteca Esoterica](https://www.bibliotecaesoterica.com/libros-de-ocultismo-pdf/)- Ocultismo, Hermetismo, Esoterica
+- [Eat The fruit](https://www.eatthefruit.com/media-library/pdf-library/) Mitología y textos arcaicos
+- [MasonicLib](https://masonicshop.com/masonic-library/) Biblioteca masonica
+- [Library of Eris](https://www.libraryoferis.org/) Discordianismo
+- [Library of Logois](https://logoilibrary.com/)
+
+### Abrahamico
+- [betmidrashonline](https://www.betmidrashonline.com/biblioteca) / [Sefaria](https://www.sefaria.org/translations/es) Traducciones de textos judíos
+- [deadseascrolls](https://www.deadseascrolls.org.il/)[2, es](http://dss.collections.imj.org.il/es/home) Archivo de los manuscritos del mar muerto
+- [digivatlib](https://digi.vatlib.it/) biblioteca del vaticano
+- [Awesome Islam](https://github.com/AhmedKamal/awesome-Islam) Herramientas relacionadas al Islam
+- [Quran](https://quran.com/es) Leer el coran
+- [Biblia](https://www.biblegateway.com/?language=es) Leer la biblia
+- [CCEL](https://www.ccel.org/) Literatura cristiana
+- [Muslim Scholar](https://muslimscholars.info/) Base de datos mulman
+
+### Dharmico
+- [WisdomLib](https://www.wisdomlib.org/) Dharmicos textos
+- [shastras](https://www.shastras.com/) hinduismo
+- [EnciclopedyofHinduism](https://archive.org/details/ConstanceA.JonesJamesD.RyanEncyclopediaOfHinduism/)
+- [Bhagavad Gita app](https://github.com/WirelessAlien/BhagavadGitaApp)  apps para leer el bhagavad gita
+- [Vedabase](https://vedabase.io/en/)
+- [Budism Enciclopedia](https://archive.org/details/EdwardA.IronsEncyclopediaOfBuddhismEncyclopediaOfWorldReligions/) enciclopedia budista
+- [armadharma](https://www.atmadharma.com/index.html) Jainismo
+
+
+
+## Mitología
+**General**
+- [Mitología](https://www.mitologia.info/)/[mitologíaclasica](https://portalmitologia.com/)/[Mythopedia](https://mythopedia.com/)/[Panteon](https://pantheon.org/) wikis de textos multimitologicos
+- [Godchecker](https://www.godchecker.com/)
+**Misc**
+- [Germanica]()
+### Griega
+- [GreekMythology](https://www.greekmythology.com/es)
+- [THEOI](https://www.theoi.com/Library.html)
+- [Greek Epigraphy](https://epigraphy.packhum.org/)
+
+### Nórdica
+- [Sagadb](https://www.sagadb.org/) Base de datos de textos de Islandia
+- [The nine worlds](https://www.germanicmythology.com/index.html#Fornaldars%C3%B6gur_Nor%C3%B0urlanda_)
+- [Skaldic](https://skaldic.ku.dk/q?p=skp) Traducciones de poesía nordica.
+- [Altnordische](https://archive.org/details/altnordischesag01mogkgoog/page/n11/mode/2up) Compilación de textos de Islandia
+- [Project Runeberg](https://runeberg.org/)
+- [Saga conference](https://sagaconference.org/SC11/SC11.html)
+- [The old Norse sagas](https://archive.org/details/in.ernet.dli.2015.499487)
+- [Norse Mytho](https://archive.org/details/NorseMythology)
+
+
+### Celta
+- [CELT](https://celt.ucc.ie/) Catalogo
+- [Mitología celta y nórdica](https://dn710200.ca.archive.org/0/items/biblioteca-pdf-en-espanol/Mitologia%20Celta%20y%20Nordica-%20Alessandra%20Bartolotti.pdf)
+- [El ciclo mitológico irlandés y la mitología céltica ](https://catalogo.biblioteca.iberotijuana.edu.mx/bib/15759)
+
+### Egipcia
+- [Amigos de la egiptología](https://egiptologia.com/category/biblioteca/biblioteca-virtual/)
+- [AEDE](https://aedeweb.com/)
+- [Egyptian myths.net](http://www.egyptianmyths.net/)
+- [Egypt mythology](https://egyptianmythology.com/)
+- [Digital egyptology](https://digitalegyptology.org/data/databases/)
+- [Online Bibliography](https://oeb.griffith.ox.ac.uk/)
+- [Oxford egypt db](https://libguides.bodleian.ox.ac.uk/egyptology/databases)
+
+### China
+- [Myths of China](https://mythsofchina.com/explore )
+- [Mythology Chinese](https://www.mythologychinese.com/)
+- [Chinese mythology](https://chinamythica.com/)
+
+### Japonesa
+- [YOKAI](https://yokai.com/)
+- [Odyst](https://www.odyst.com/)
+- [Ekotumi](https://www.ekotumi.jp/japanesemythweb)
+- [nichibun](https://www.nichibun.ac.jp/en/db/category/yokai/)
+
+### Literatura de los nativos de America
+- [Literatura indigena ](https://www.enciclopediaindigena.com/) Multiple
+- [Native languages](https://www.native-languages.org/) Multiple
+- [Tlacuatzin](https://tlacuatzin.org/) Multiple
+- [Pueblos indigenas](https://pueblosindigenas.es/) Multiple
+- [Inuit Mytho](https://www.inuitmyths.com/index.htm) Inuit
+
+
+
+
+
