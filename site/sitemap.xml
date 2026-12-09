@@ -22,9 +22,15 @@
         <loc>https://Librethoth.pages.dev/Indice/juegos/</loc>
       </url>
       <url>
+        <loc>https://Librethoth.pages.dev/Indice/libros/</loc>
+      </url>
+      <url>
         <loc>https://Librethoth.pages.dev/Indice/privsec/</loc>
       </url>
       <url>
         <loc>https://Librethoth.pages.dev/glosario/</loc>
+      </url>
+      <url>
+        <loc>https://Librethoth.pages.dev/notes/audiobookbay/</loc>
       </url>
 </urlset>

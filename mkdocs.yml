@@ -2,6 +2,8 @@ site_name: LibreThoth
 site_url: https://Librethoth.pages.dev/
 extra_css:
   - stylesheets/extra.css
+extra_javascript:
+  - javascripts/critical-notes.js
 plugins:
   - search
   - glightbox
@@ -55,5 +57,6 @@ nav:
     - Peliculas y Series: Indice/MovieTV.md
     - Música: Indice/Musik.md
     - Juegos: Indice/juegos.md
+    - Lectura: Indice/libros.md
   - Glosario: glosario.md
     

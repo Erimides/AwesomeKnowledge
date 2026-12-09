@@ -17,3 +17,42 @@ a:has(svg) svg > title {
   border-color: #7216a3;
   color: #fff;
 }
+.critical-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  background: rgba(0, 0, 0, 0.55);
+}
+
+.critical-modal {
+  position: relative;
+  max-width: 32rem;
+  padding: 1.5rem;
+  border-radius: 0.4rem;
+  background: var(--md-default-bg-color);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+}
+
+.critical-close {
+  position: absolute;
+  top: 0.4rem;
+  right: 0.6rem;
+  border: 0;
+  background: none;
+  font-size: 1.5rem;
+  line-height: 1;
+  cursor: pointer;
+  color: var(--md-default-fg-color);
+}
+
+.critical-remember {
+  display: block;
+  margin-top: 1rem;
+  font-size: 0.75rem;
+  opacity: 0.8;
+}
+.critical-source { display: none; }

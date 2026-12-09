@@ -73,8 +73,3 @@ para eso utilizar esta [herramienta](https://addon-manager.viren070.me/) manteni
 !!! note
     En caso de no encontrar subitutlos desde stremio directamente [subdivx](https://subdivx.com/) suele ser fiable
 
-
-!!! warning 
-    En Linux Stremio puede fallar, con bugs y crasheos como [este](https://github.com/Stremio/stremio-bugs/issues/2737) 
-
-# Fin
